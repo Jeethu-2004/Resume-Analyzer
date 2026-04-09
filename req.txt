@@ -1,0 +1,5 @@
+python -m venv venv
+venv\Scripts\activate   # Windows
+
+pip install PyPDF2 scikit-learn streamlit openai nltk
+
